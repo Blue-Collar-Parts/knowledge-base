@@ -189,6 +189,18 @@ many pages that add nothing for the reader is.
 9. **Dates are real.** `publishedAt` is the day the page goes live.
    `updatedAt` changes only when the content changes, never to make a page
    look fresh.
+10. **Read the draft line by line before review.** Take each section on its
+    own: set one sentence per line with its word count in front, then read the
+    column. Fix sentence lengths that never vary, sentences that open on a worn
+    connective ("so", "plus", "now", "however"), phrases repeated within the
+    page, sections that all close the same way (three "See [link]." endings),
+    and sentences that add nothing to the one before. Two things are fixed: the
+    bold direct answer that leads each section (rule 5) and the technician's
+    exact terms, which repeat because they are precise. The method is
+    `bcp-docs/ai-knowledge/skills/bcp-skills/skills/visual-craft/references/script.md`
+    W10–W12, from Verlyn Klinkenborg's *Several Short Sentences About Writing*
+    (bcp-docs#1412). The `search-review` skill runs it on a KB pull request as
+    an advisory.
 
 ## Rules for regulatory content
 
